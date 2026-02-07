@@ -1,0 +1,29 @@
+# ---- Secrets ----
+.env
+.env.*
+*.key
+*.pem
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ---- Virtual Environment ----
+venv/
+.env/
+.venv/
+
+# ---- LangChain / FAISS ----
+faiss_index/
+*.faiss
+
+# ---- OS / Editor junk ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- Logs ----
+*.log
